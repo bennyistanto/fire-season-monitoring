@@ -14,7 +14,7 @@ cells:
         build: "raster dNBR di atas dua tile Sentinel-2 antara 25 Juli dan 23 Oktober 2019, digambar dalam kelas keparahan USGS, layer bekas terbakar dari ambang yang ditetapkan sebelumnya, dan perbandingan bekas terbakar itu dengan deteksi VIIRS dan kejadian kebakaran"
         needs: "proyek dari Bab 8 dan koneksi internet"
         time: "sekitar 90 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

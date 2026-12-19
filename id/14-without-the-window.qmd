@@ -4,7 +4,7 @@ glance:
   build: "rangkaian harian yang berjalan tanpa seorang pun di depan keyboard: `prepare_firms.py`, yang menambahkan file FIRMS hari itu ke musim tanpa menambahkan satu deteksi dua kali, `daily.py`, yang menjalankan setiap langkah melalui `qgis_process` dan menulis log, dan `daily.bat`, yang dijalankan Windows Task Scheduler setiap pagi"
   needs: "skrip dari Bab 13"
   time: "sekitar 120 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: f11eacb00166
 ---
 

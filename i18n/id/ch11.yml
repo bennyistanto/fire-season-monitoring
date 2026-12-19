@@ -14,7 +14,7 @@ cells:
         build: "angin rata-rata selama hari-hari setiap kejadian dari 207 kejadian kebakaran terbesar, sebuah baji searah angin dari setiap kejadian, dan jumlah penduduk di dalam baji-baji itu, yang dihitung melalui dua jalur, untuk provinsi dan setiap kabupaten"
         needs: "proyek dari Bab 10, dan `fire_events` dari Bab 6"
         time: "sekitar 90 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

@@ -4,7 +4,7 @@ glance:
   build: "musim 2019 sebagai tile web: sebuah folder berisi tile PNG beserta halaman Leaflet, tile yang sama dalam satu file MBTiles, dan tile vektor kabupaten, kejadian kebakaran, dan deteksi, masing-masing layer dengan rentang zoom-nya sendiri; setiap jumlah tile diperiksa terhadap rumus untuk extent dan tingkat zoom-nya"
   needs: "output skrip fire season untuk Juli sampai November (Bab 13)"
   time: "sekitar 90 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: f2ee9bfde857
 ---
 

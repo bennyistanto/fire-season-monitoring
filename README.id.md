@@ -1,6 +1,6 @@
-# QGIS Lanjutan: Pemantauan Musim Kebakaran Otomatis
+# QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis
 
-Tutorial dari [OSGeo Indonesia](https://osgeo.id/): kursus QGIS tingkat lanjutan, dari awal sampai akhir, tentang satu
+Tutorial dari [OSGeo Indonesia](https://osgeo.id/): kursus QGIS tingkat lanjut, dari awal sampai akhir, tentang satu
 pertanyaan nyata. **Apa yang dilihat satelit pada musim kebakaran 2019 di Kalimantan Tengah, di mana dan kapan terjadi
 kebakaran, apa yang terbakar dan ke mana asapnya pergi, dan dapatkah QGIS melaporkannya setiap hari dengan
 sendirinya?** Pembaca memuat titik panas satelit selama setahun, ratusan ribu baris, mengelompokkannya menjadi kejadian

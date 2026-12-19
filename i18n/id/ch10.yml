@@ -14,7 +14,7 @@ cells:
         build: "angin dan hujan ERA5 sepanjang musim sebagai dua mesh layer, peta angin yang dapat ditelusuri 6 jam demi 6 jam, hujan satu dasarian dari Mesh Calculator, dan awal musim hujan di setiap kabupaten menurut aturan BMKG"
         needs: "proyek dari Bab 9 (hanya kabupaten yang dipakai)"
         time: "sekitar 75 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

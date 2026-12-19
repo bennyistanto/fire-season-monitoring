@@ -14,7 +14,7 @@ cells:
         build: "`hotspots_snpp` yang digerakkan temporal controller hari demi hari dalam WIB, animasi musim, raster kernel density, dan layer `hex_day` berisi heksagon yang dihitung per hari"
         needs: "proyek dari Bab 3"
         time: "sekitar 75 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

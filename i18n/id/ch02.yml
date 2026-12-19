@@ -14,7 +14,7 @@ cells:
         build: "layer `hotspots_snpp` di `kalteng.gpkg`: 180.850 deteksi VIIRS tahun 2019 di sekitar provinsi yang ditandai FIRMS sebagai kebakaran vegetasi, masing-masing dengan kabupaten tempatnya jatuh, dihitung dengan tiga cara"
         needs: "proyek dari Bab 1"
         time: "sekitar 60 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

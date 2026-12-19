@@ -4,7 +4,7 @@ glance:
   build: "dua model: `fire_events`, yang mengubah kumpulan deteksi apa pun menjadi kejadian kebakaran seperti di Bab 5 dan 6, dan `fire_season`, yang menerima kedua layer VIIRS, sebuah area, sebuah musim, dan peta gambut, memutuskan apakah ada yang perlu diklaster, menjalankan `fire_events` di dalam dirinya, dan memberi kejadian di gambut dan di luar gambut; dijalankan sekali untuk provinsi dan sekali per kabupaten"
   needs: "proyek dari Bab 7"
   time: "sekitar 120 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: a719d4c9e168
 ---
 

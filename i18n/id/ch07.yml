@@ -14,7 +14,7 @@ cells:
         build: "peta gambut yang dipotong sebatas provinsi pada grid aslinya, luas gambut setiap kabupaten, layer `viirs_peat` yang menandai setiap deteksi VIIRS musim ini sebagai berada di gambut atau tidak, dan hitungan yang sama melalui jalur kedua lewat poligon"
         needs: "proyek dari Bab 6"
         time: "sekitar 75 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

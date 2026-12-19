@@ -4,7 +4,7 @@ glance:
   build: "dua sesi di Python console, yaitu deteksi per hari dan ST-DBSCAN dengan sembilan pengaturan, serta skrip Processing `fire_season_script.py`, yang memberi kejadian kebakaran, deteksi beserta gambutnya, serta kejadian di dalam dan di luar gambut yang sama dengan model `fire_season` baris demi baris, melaporkan progresnya, dan berhenti bila diminta"
   needs: "proyek dari Bab 12"
   time: "sekitar 120 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: a4e6c922f2eb
 ---
 

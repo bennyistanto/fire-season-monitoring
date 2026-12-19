@@ -4,7 +4,7 @@ glance:
   build: "proyek `kalteng.qgz` dalam SRGI2013 / UTM zone 49S, satu GeoPackage `kalteng.gpkg` berisi batas wilayah dan tabel luas kebakaran SiPongi, serta musim dan zona waktu tutorial ini sebagai variabel proyek"
   needs: "QGIS 4.4, dan file-file di `sample-data/`"
   time: "sekitar 60 menit"
-  level: "lanjutan; Anda sudah menyelesaikan QGIS Menengah: Aksesibilitas Kesehatan, atau sudah terbiasa dengan ekspresi, Processing, dan GeoPackage"
+  level: "lanjut; Anda sudah menyelesaikan QGIS Menengah: Aksesibilitas Kesehatan, atau sudah terbiasa dengan ekspresi, Processing, dan GeoPackage"
 translated-from: e348976bffab
 ---
 

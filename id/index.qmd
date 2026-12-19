@@ -1,10 +1,10 @@
 ---
-title: "QGIS Lanjutan: Pemantauan Musim Kebakaran Otomatis"
-description: "Musim kebakaran 2019 di Kalimantan Tengah, dari titik panas satelit selama setahun sampai buletin harian yang dibuat QGIS dengan sendirinya: kursus QGIS lanjutan tentang satu pertanyaan nyata."
+title: "QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis"
+description: "Musim kebakaran 2019 di Kalimantan Tengah, dari titik panas satelit selama setahun sampai buletin harian yang dibuat QGIS dengan sendirinya: kursus QGIS tingkat lanjut tentang satu pertanyaan nyata."
 toc: false
 ---
 
-# QGIS Lanjutan: Pemantauan Musim Kebakaran Otomatis
+# QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis
 
 ::: {.lead}
 Musim kebakaran 2019 di Kalimantan Tengah: dari titik panas satelit selama setahun sampai buletin yang dibuat QGIS

@@ -14,7 +14,7 @@ cells:
         build: "layer `hotspots_noaa20` dan `hotspots_modis` di samping `hotspots_snpp`, ketiganya dengan saat lintasan dalam UTC serta tanggal dan jam dalam WIB, dan hitungan per hari yang dibuat dengan dua cara"
         needs: "proyek dari Bab 2"
         time: "sekitar 75 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

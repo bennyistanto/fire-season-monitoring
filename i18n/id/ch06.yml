@@ -14,7 +14,7 @@ cells:
         build: "layer `fire_events` di `kalteng.gpkg`: satu poligon per kejadian kebakaran, seluruhnya 3.003, dengan hari pertama dan terakhirnya, durasinya, jumlah deteksinya, kabupatennya, dan luas garis luarnya"
         needs: "proyek dari Bab 5"
         time: "sekitar 60 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

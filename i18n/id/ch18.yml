@@ -14,7 +14,7 @@ cells:
         build: "tidak ada layer baru: tiga ukuran musim ini berdampingan (deteksi VIIRS, bekas terbakar Bab 9, dan luas kebakaran SiPongi), deteksi per km² terbakar di enam provinsi, porsi di gambut menurut setiap ukuran, daftar hal yang tidak dapat dikatakan buletin, dan daftar periksa setiap pemeriksaan dalam tutorial ini"
         needs: "deteksi beserta gambutnya dari Bab 13, mask lahan terbakar dari Bab 9, dan tabel SiPongi dari Bab 1"
         time: "sekitar 90 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

@@ -4,7 +4,7 @@ glance:
   build: "pengukuran waktu rantai harian, langkah demi langkah dan di dalam langkah fire season, pada tiga ukuran hingga kelima provinsi Kalimantan selama setahun penuh; setiap percepatan dicoba pada langkah yang menjadi sasarannya, beserta pengaruhnya pada hasil; dan perbaikan skrip fire season untuk kejadian yang garis luarnya berupa garis, yang diperiksa tidak mengubah hal lain"
   needs: "rantai Bab 14 dan skrip Bab 13"
   time: "sekitar 120 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: 17e784182830
 ---
 

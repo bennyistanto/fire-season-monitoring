@@ -4,7 +4,7 @@ glance:
   build: "layout A4, `Daily bulletin`, yang mengisi dirinya sendiri dari file-file hari itu: peta deteksi hari itu dan kejadian yang menyala, hari itu dalam angka, tabel kabupaten, dua grafik, dan kejadian-kejadian terbesar; sebuah atlas dengan satu halaman per hari, yang diekspor ke PDF oleh rantai Bab 14 dan diperiksa terhadap angka hasil hitungan manual"
   needs: "rantai Bab 14, yang dijalankan untuk 14 September 2019"
   time: "sekitar 150 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: 921c2753f4c7
 ---
 

@@ -14,7 +14,7 @@ cells:
         build: "koneksi STAC ke Earth Search, dua scene Sentinel-2 yang cerah pada 25 Juli dan 23 Oktober 2019 di atas kejadian kebakaran terbesar, dibuka dari cloud tanpa diunduh, dan mask awan dari band klasifikasi scene-nya"
         needs: "proyek dari Bab 7 dan koneksi internet; tanpa akun"
         time: "sekitar 60 menit"
-        level: "lanjutan"
+        level: "lanjut"
       ---
 
   - n: 1

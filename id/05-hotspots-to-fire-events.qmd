@@ -4,7 +4,7 @@ glance:
   build: "layer `viirs_events` di `kalteng.gpkg`: 181.386 deteksi VIIRS musim ini di provinsi, masing-masing dengan kejadian kebakaran tempatnya bergabung, atau ditandai sebagai noise"
   needs: "proyek dari Bab 4"
   time: "sekitar 60 menit"
-  level: "lanjutan"
+  level: "lanjut"
 translated-from: 173da1a33d5b
 ---
 

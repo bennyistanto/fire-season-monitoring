@@ -21,7 +21,7 @@ for each English term, the Indonesian the chapters use, and where they do not ag
 - Section names: Tujuan pembelajaran, Sebelum menjalankan, Lihat dulu sebelum lanjut, Satu langkah tambahan di
   Windows, Checkpoint, Pemecahan masalah (Gejala, Penyebab, Solusi), Selanjutnya. "Check:" in a heading =
   "Pemeriksaan:".
-- Glance: "about 60 minutes" = "sekitar 60 menit", "advanced" = "lanjutan".
+- Glance: "about 60 minutes" = "sekitar 60 menit", "advanced" = "lanjut" (Tingkat: lanjut); the QGIS **Advanced parameters** stay *parameter lanjutan*.
 - Compass directions in prose: BT/BB for longitude, LU/LS for latitude (114° BT).
 - Times in prose with a dot, as EYD writes them: pukul 00.32 WIB, 17.32 UTC, 13.30 waktu matahari setempat, also in
   tables of the chapter's own results (18 Des 04.16), with seconds too (pukul 14.50.59). A time QGIS shows or a data
@@ -66,7 +66,7 @@ for each English term, the Indonesian the chapters use, and where they do not ag
 | input, output | input, output |
 | script | skrip; quoted messages keep "script" |
 | check (the check of a chapter) | pemeriksaan |
-| QGIS Advanced: Automated Fire Season Monitoring | QGIS Lanjutan: Pemantauan Musim Kebakaran Otomatis |
+| QGIS Advanced: Automated Fire Season Monitoring | QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis |
 | QGIS Intermediate: Health Accessibility | QGIS Menengah: Aksesibilitas Kesehatan |
 
 ### Fire season monitoring (this tutorial)
