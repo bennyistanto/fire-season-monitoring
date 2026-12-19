@@ -1,5 +1,8 @@
 # QGIS Tingkat Lanjut: Pemantauan Musim Kebakaran Otomatis
 
+> Ini adalah repositori kerja. Versi terbitnya dirender di <https://osgeo.id/fire-season-monitoring/id/> dari sumber di
+> <https://github.com/osgeoid/fire-season-monitoring>, tempat issue dan pull request diajukan.
+
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/): kursus QGIS tingkat lanjut, dari awal sampai akhir, tentang satu
 pertanyaan nyata. **Apa yang dilihat satelit pada musim kebakaran 2019 di Kalimantan Tengah, di mana dan kapan terjadi
 kebakaran, apa yang terbakar dan ke mana asapnya pergi, dan dapatkah QGIS melaporkannya setiap hari dengan

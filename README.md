@@ -1,5 +1,9 @@
 # QGIS Advanced: Automated Fire Season Monitoring
 
+> This is the working repository. The published version is rendered at
+> <https://osgeo.id/fire-season-monitoring/en/> from the source at <https://github.com/osgeoid/fire-season-monitoring>,
+> where issues and pull requests go.
+
 A tutorial by [OSGeo Indonesia](https://osgeo.id/): an advanced course in QGIS, end to end, on one real question.
 **What did the satellites see in the 2019 fire season of Kalimantan Tengah, where and when did it burn, what burned
 and where did the smoke go, and can QGIS report it every day by itself?** The reader loads a year of satellite
