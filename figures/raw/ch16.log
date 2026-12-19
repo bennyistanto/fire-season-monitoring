@@ -1,0 +1,11 @@
+QGIS 4.4.0-Auckland
+ok    start
+ok    dialog
+ok    writer
+FAIL  vector
+Traceback (most recent call last):
+  File "C:\Users\benny\OneDrive\Documents\Github\fire-season-monitoring\qgis\shotlib.py", line 113, in step
+    f()
+  File "<string>", line 117, in vector
+AttributeError: 'NoneType' object has no attribute 'setItemVisibilityChecked'
+

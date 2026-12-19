@@ -1,0 +1,17 @@
+QGIS 4.4.0-Auckland
+ok    start
+ok    source_manager
+ok    add_meshes
+ok    <lambda>
+ok    <lambda>
+ok    wind_snap
+ok    identify
+ok    props_Datasets
+ok    props_Vectors
+ok    mesh_calc
+ok    rain_map
+ok    <lambda>
+ok    <lambda>
+ok    rain_snap
+ok    export_dialog
+ok    done

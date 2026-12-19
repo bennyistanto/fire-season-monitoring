@@ -1,0 +1,15 @@
+QGIS 4.4.0-Auckland
+ok    light
+ok    watchdog
+ok    state
+ok    viirs
+ok    labels
+ok    write_notes
+ok    dialog_05_dbscan
+ok    dbscan
+ok    write_notes
+ok    dialog_05_stdbscan
+ok    stdbscan
+ok    write_notes
+ok    calc_05_check
+ok    write_notes
